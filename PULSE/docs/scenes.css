@@ -1,0 +1,43 @@
+/* Each PULSE destination has its own illustration. Filtered collections use microscopy or structure art. */
+#main{--scene:url(art/scenes/primitives.webp)}
+#main[data-section=tools]{--scene:url(art/scenes/tools.webp)}
+#main[data-section=connections]{--scene:url(art/scenes/connections.webp)}
+#main[data-section=evidence]{--scene:url(art/scenes/research.webp)}
+#main[data-section=docs]{--scene:url(art/scenes/docs.webp)}
+#main[data-section=workflows]{--scene:url(art/scenes/workflows.webp)}
+#main[data-section=contribute]{--scene:url(art/scenes/contribute.webp)}
+#main[data-section=saved]{--scene:url(art/scenes/saved.webp)}
+#main[data-subject=genomics]{--scene:url(art/scenes/genomics.webp)}
+#main[data-subject=epigenomics]{--scene:url(art/scenes/epigenomics.webp)}
+#main[data-subject=singlecell]{--scene:url(art/scenes/singlecell.webp)}
+#main[data-subject=transcriptomics]{--scene:url(art/scenes/transcriptomics.webp)}
+#main[data-subject=multiomics]{--scene:url(art/scenes/multiomics.webp)}
+#main .hero:before{
+ inset:0 0 0 auto;width:55%;background:linear-gradient(90deg,#03071b 1%,#03071bf0 9%,#03071b6b 30%,transparent 49%),var(--scene) center 49%/cover no-repeat
+}
+#main .hero.interior:before{width:52%}
+#main[data-section=workflows] .hero.interior:before{background-position:center,43% 50%}
+#main .hero .wrap{isolation:isolate}
+#main[data-section=tools]:not([data-subject=all]) .hero:before{background-position:center,70% 45%}
+@media(max-width:1100px){
+ #main .hero:before,#main .hero.interior:before{width:56%;background-image:linear-gradient(90deg,#03071b 1%,#03071be0 21%,#03071b36 68%),var(--scene)}
+}
+@media(max-width:800px){
+ #main .hero:before,#main .hero.interior:before{width:70%;background-image:linear-gradient(90deg,#03071b 0%,#03071bd9 40%,#03071b75 78%,#03071b33),var(--scene)}
+}
+@media(max-width:570px){
+ #main .hero:before,#main .hero.interior:before{width:100%;background-image:linear-gradient(95deg,#03071bf5 8%,#03071bca 50%,#03071b8a 90%,#03071b67),var(--scene)}
+ #main .hero p,#main .hero .underIntro{color:#f5f6ff;text-shadow:0 1px 5px #020717}
+}
+.srcLine>div,.codeRow>div,.urlBox{min-width:0;flex:1;overflow-wrap:anywhere}
+.srcLine .sourceLink,.where .sourceLink,.tourCode .sourceLink{display:block;color:var(--a2);line-height:1.42;margin-top:5px;width:fit-content;max-width:100%}
+.sourceLink:is(:hover,:focus-visible) code{text-decoration:underline;text-underline-offset:3px}
+a.sourceLink .sourceBadge,.srcLine a.sourceLink .sourceBadge{display:inline-flex;align-items:center;gap:6px;margin:0 0 4px;letter-spacing:-.01em;font:580 .875rem/1.4 Inter,Arial,sans-serif;color:#4938c1}
+.sourceBadge svg{flex:none;width:16px;height:16px}
+a.sourceLink code,.sheet a.sourceLink code,.srcInfo a.sourceLink code,.urlBox code,.sheet .urlBox code{display:block;white-space:normal;padding:0;background:none;color:#463695;overflow-wrap:anywhere;font: .88rem/1.55 ui-monospace,Consolas,monospace}
+.urlBox{margin-top:10px;background:#f1f1fd;padding:12px;border:1px solid #dcdaf7;border-radius:10px}
+.urlBox .inline{font-size:.9rem;margin-top:8px;display:inline-flex;align-items:center;gap:5px}
+.urlBox b{font-size:.91rem}
+.urlBox code{margin-top:6px}
+#detail .srcLine .icon{flex:none}
+.sourceWhere,.where [data-sourcecontext]{margin-top:8px}

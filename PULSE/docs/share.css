@@ -1,0 +1,153 @@
+/* PULSE submissions */
+.hero.interior.submitHero{padding:32px 0 38px}
+.hero.interior.submitHero p{max-width:min(60%,645px);text-wrap:pretty}
+.postWrap,.sentView{padding:28px 0 62px;max-width:1140px}
+.postTop,.postTop a,.shareTabs,.shareTabs button,.postMore summary,.sendBox summary,.sendFoot,.refTag,.entryMeta,.repoTools,.repoPath,.fileRecord,.mapPair,.recordRow,.postSuccess{display:flex;align-items:center;gap:10px}
+.postTop,.entryMeta,.refTag,.postMore summary,.recordRow{justify-content:space-between}
+.postTop,.sendFoot,.repoTools,.repoPath{flex-wrap:wrap;gap:14px 22px}
+.postTop{margin-bottom:18px}
+.postTop h2{font-size:1.5rem}
+.postTop .inline,.entryMeta .inline,.sendFoot .inline,.postMore a.inline,.sendBox .inline{font-size:.955rem;font-weight:560;color:var(--a2)}
+.postTop .inline{text-decoration:none;gap:8px}
+.postTop .inline:hover{text-decoration:underline}
+.composerGrid{display:grid;grid-template-columns:minmax(0,1.66fr) minmax(315px,1fr);gap:clamp(20px,2.2vw,32px);align-items:start}
+.sendBox,.pairGuide,.postRecords{border-radius:19px;border:1px solid #dcdfea;background:white;box-shadow:0 3px 12px #25295205}
+.sendBox{padding:clamp(18px,2.3vw,32px)}
+.shareTabs{background:#eff1f8;border-radius:13px;gap:4px;padding:5px;margin-bottom:22px}
+.shareTabs button{flex:1;justify-content:center;min-height:46px;padding:8px;border-radius:9px;letter-spacing:-.015em;font-size:1rem;font-weight:550;color:#45516a}
+.shareTabs button:hover{background:#ffffff94}
+.shareTabs button[aria-pressed=true]{background:white;color:var(--a2);box-shadow:0 1px 3px #2d285421,0 0 0 1px #dadfed}
+#shareFields{border:0;min-inline-size:0;padding:0;margin:0}
+.sendBox label{display:block;font-size:1.03rem;line-height:1.4;font-weight:600;letter-spacing:-.012em;margin-bottom:10px}
+.sendBox textarea,.sendBox input[type=search],.sendBox input[type=url],.sendBox select{font:inherit;border:1px solid #bec5d6;border-radius:10px;padding:12px 14px;width:100%;background-color:#fff;display:block;line-height:1.5}
+.sendBox textarea{resize:vertical;min-height:112px}
+.sendBox textarea::placeholder,.sendBox input::placeholder{color:#697389;opacity:1}
+.sendBox select{appearance:none;padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23544ca0' stroke-width='1.7'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 11px center}
+.sendBox button:disabled{cursor:progress;opacity:.65}
+.sendBox .inline:hover,.entryMeta button{text-decoration:underline;text-underline-offset:3px}
+.entryMeta{margin-top:7px;font-size:.875rem;color:var(--muted);min-height:26px}
+.entryMeta .inline{font-size:.915rem;text-decoration:none}
+#characters{margin-left:auto}
+.sendBox summary,.postMore summary{cursor:pointer;list-style:none;font-size:.98rem;font-weight:560;min-height:44px;letter-spacing:-.009em}
+.sendBox summary::-webkit-details-marker,.postMore summary::-webkit-details-marker{display:none}
+.sendBox summary span{font-weight:430;color:var(--muted);font-size:.875rem}
+.sendBox summary svg:last-child,.postMore summary svg{margin-left:auto}
+.sendBox details[open]>summary svg:last-child,.postMore[open] summary svg{transform:rotate(180deg)}
+#componentsBox{margin:12px 0 14px;border-block:1px solid var(--line);padding:3px 0}
+.partPicks{display:flex;flex-wrap:wrap;gap:8px;padding:6px 0 14px}
+.partPicks label{margin:0;position:relative;cursor:pointer}
+.partPicks input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.partPicks span{display:inline-flex;align-items:center;border-radius:8px;border:1px solid #d5d9e6;color:#434c65;background:#fff;font-size:.91rem;font-weight:500;padding:8px 12px}
+.partPicks input:checked+span{background:var(--tint);color:#3d2ca5;border-color:#8175e5}
+.partPicks input:focus-visible+span{outline:3px solid var(--a);outline-offset:2px}
+.focusPick{margin:-7px 0 14px}
+.focusPick summary{color:var(--a2);font-size:.965rem;gap:7px;justify-content:flex-start}
+.focusPick summary span{margin-left:4px}
+.focusPick[open] summary svg:first-child{transform:rotate(45deg)}
+#refChoices{max-height:195px;overflow:auto;margin:5px 0 12px}
+#refChoices button{width:100%;text-align:left;padding:10px 12px;border-bottom:1px solid #eceef5;font-weight:530;overflow-wrap:anywhere}
+#refChoices button:is(:hover,:focus){background:var(--tint);outline-offset:-3px!important}
+#refChoices small,.fileRow small{display:block;font-weight:400;color:var(--muted);font-size:.875rem;margin-top:3px}
+#removeRef{margin-left:16px}
+.refTag{align-items:center;padding:12px 16px;margin-bottom:20px;background:#f6f6fc;border-radius:10px}
+.refTag span{display:block;font-size:.95rem;overflow-wrap:anywhere}
+.refTag span+span{margin-top:5px}
+.refTag b{display:inline-block;font-size:.9rem;font-weight:560;color:#5546ac;min-width:80px}
+.sendBox .guard,.pickHelp{font-size:.9rem;line-height:1.52}
+.sendFoot{margin-top:18px}
+.sendFoot .btn{min-height:46px;padding:11px 22px;font-size:1rem}
+.sendFoot .inline{display:inline-flex;gap:7px;align-items:center}
+#shareError:not(:empty),#fileMessage:not(:empty){color:#a32337;margin:10px 0}
+#postFiles,#postGit{margin:0 0 20px}
+.pickHelp{margin-top:8px}
+.sendBox .dropzone{cursor:pointer;background:#f8f8ff;border:1.6px dashed #958ce2;border-radius:14px;position:relative;display:flex;align-items:center;flex-direction:column;padding:21px 12px;gap:7px;text-align:center;color:#30334a;font-weight:430}
+.dropzone input{position:absolute;inset:0;height:100%;width:100%;opacity:0;cursor:pointer}
+.dropzone .svg,.dropzone b{color:var(--a2)}
+.dropzone b{font-weight:590}
+.dropzone small{font-size:.89rem;color:#535e72}
+.sendBox .dropzone:is(:hover,:focus-within,.over){background:#f0edff;border-color:#4834c2}
+.dropzone:focus-within{outline:2px solid var(--a)}
+.fileRow{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,39%) 32px;gap:10px;align-items:center;padding-top:12px}
+.fileRow div{font-size:.96rem;overflow-wrap:anywhere}
+.fileRow label{margin:0}
+.fileRow select{font-size:.925rem;padding-block:7px;font-weight:480}
+.fileRow button{min-height:38px}
+.postAfter{margin-top:14px;padding:0 4px}
+.postMore{padding:4px 0;border-bottom:1px solid var(--line)}
+.postMore summary{min-height:48px}
+.postMore[open]{padding-bottom:17px}
+.postMore p{margin:6px 0 10px;font-size:.96rem}
+.repoPath{gap:8px;margin-block:8px}
+.repoPath small{background:#eef0f8;padding:3px 7px;font-size:.86rem;border-radius:5px}
+.repoPath code,.repoPath a{overflow-wrap:anywhere}
+.setLink{margin-top:8px;display:inline-block}
+.pairGuide{padding:clamp(19px,2vw,28px);background:linear-gradient(142deg,#fafaff,white 66%);box-shadow:none}
+.pairGuide h2{font-size:1.34rem;line-height:1.28;margin:0 0 24px}
+.paired>div{display:flex;gap:15px;position:relative;align-items:flex-start}
+.paired>div+div{margin-top:24px}
+.paired>div:first-child:before{content:"";position:absolute;top:54px;bottom:-17px;left:23px;width:2px;background:linear-gradient(#bbb2fb,#b1d9df)}
+.paired img.art{width:48px;height:48px;object-fit:contain;flex:none}
+.paired h3{font-size:1.09rem;letter-spacing:-.015em;margin:0 0 3px}
+.pairGuide .paired p{font-size:1rem;line-height:1.5;margin:2px 0 0;color:#4c566c}
+.paired .inline{display:inline-flex;margin-top:10px;font-size:1rem;font-weight:570;color:var(--a2)}
+.mapPair{border-top:1px solid var(--line);margin-top:22px;padding-top:18px;color:var(--a2);font-size:.955rem;font-weight:570}
+.mapPair svg{flex:none}.mapPair:hover{text-decoration:underline}
+.sentView{max-width:900px}
+.recordRow{padding:23px 26px;gap:20px}
+.recordRow+.recordRow{border-top:1px solid var(--line)}
+.recordRow:hover{background:#f9f8ff}
+.recordRow div,.recordBody{min-width:0;overflow-wrap:anywhere}
+.recordRow small,.recordBody small{color:var(--muted);font-size:.9rem}
+.recordRow h3{margin:6px 0}
+.recordRow p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.postStatus{font-size:.87rem;border-radius:40px;background:#eeeaff;color:#4734a9;padding:6px 11px;white-space:nowrap;display:inline-flex}
+.postRecords{overflow:hidden;margin-bottom:18px}
+.postSuccess{background:#e4f6f2;color:#195a4f;padding:14px 18px;border-radius:12px;margin-bottom:16px}
+.verbatim{white-space:pre-wrap}
+.sentView .sendBox>*+*{margin-top:14px}
+.sentView .sendBox+.sendBox{margin-top:18px}
+.sentView .sendBox select{max-width:320px}
+.sentView .sendBox h2{font-size:1.4rem}
+.sentView .sendBox [role=status]{display:inline-block;margin-left:12px}
+.fileRecord{color:var(--a2);font-weight:530}
+@media(max-width:900px){
+ .composerGrid{grid-template-columns:1fr}
+ .hero.interior.submitHero p{max-width:80%}
+ .postWrap,.sentView{max-width:705px}
+}
+@media(max-width:580px){
+ .hero.interior.submitHero{padding:24px 0 26px}
+ .hero.interior.submitHero h1{font-size:clamp(28px,7.6vw,36px)}
+ .hero.interior.submitHero p{max-width:96%;margin-top:9px;font-size:1rem}
+ .postWrap,.sentView{padding-top:21px}
+ .postTop{margin-bottom:14px;gap:8px}
+ .postTop h2{font-size:1.13rem}
+ .postTop .inline{font-size:.9rem}
+ .shareTabs{margin:-3px -3px 16px;padding:4px;gap:2px}
+ .shareTabs button{flex-direction:column;padding:8px 0;gap:4px;min-height:61px;font-size:.875rem}
+ .shareTabs .svg{width:18px;height:18px}
+ .sendBox{padding:16px}
+ .sendBox summary,.postMore summary{font-size:.95rem;gap:6px;flex-wrap:wrap}
+ .sendBox summary span{font-size:.875rem}
+ .focusPick summary span{margin-left:0}
+ .refTag b{display:block}
+ .refTag span{font-size:.92rem}
+ .sendFoot{gap:14px}
+ .sendFoot .btn{padding-inline:15px;font-size:.95rem}
+ .sendFoot .inline{font-size:.9rem}
+ .fileRow{grid-template-columns:minmax(0,1fr) 38px;gap:4px}
+ .fileRow label{grid-column:1;grid-row:2}
+ .fileRow button{grid-column:2;grid-row:1/3}
+ .recordRow{display:grid;padding:16px;gap:9px}
+ .postStatus{justify-self:start}
+ .sentView .postTop .repoTools{gap:10px}
+}
+
+
+#postGit #githubOptions{margin:0 0 18px;padding:0 15px 4px;border-radius:12px;background:#f6f6fd;border:1px solid #e1e2f0}
+#postGit #githubOptions[open]{padding-bottom:12px}
+#postGit .repoPath{margin-top:0}
+#postGit #repoInfo p{font-size:.91rem;margin-bottom:2px}
+#postGit #repoInfo .repoTools,.setLink{margin-top:8px}
+#fileMessage:empty+#keepFiles,#attached:empty~#keepFiles{display:none}
+.sendBox .focusPick summary svg{margin-left:0}

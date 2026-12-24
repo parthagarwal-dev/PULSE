@@ -1,0 +1,126 @@
+/* PULSE research views */
+.useLink{position:relative;z-index:1;display:inline-flex;gap:.55rem;align-items:center;color:var(--a2);font-weight:570;font-size:.9rem;min-height:30px}
+.useLink svg{flex:none}
+.useLink:hover{text-decoration:underline;text-underline-offset:4px}
+.useHeading,.mapFoot,.mapFoot>div,.planLinks,.planNav button,.lifeTitle,.lifeSteps button,.opNote{display:flex;align-items:center;gap:14px}
+.useHeading,.mapFoot,.planLinks{justify-content:space-between;flex-wrap:wrap}
+.useHeading .mapShortcut{margin:0}
+.useHeading h3{font-size:1.09rem}
+.sheet .relation small{font:inherit;color:#52627a;font-size:.875rem;font-weight:450}
+.sheet .chips span,.planSide .chips span{background:#f1f3fa;color:#36445d;border-radius:6px;padding:5px 10px;font-size:.9rem;overflow-wrap:anywhere}
+.sheet .field>p,.sheet .sample p,.sheet .detailTitle p,.sheet .suggestion p{font-size:1rem}
+.sheet .suggestion{margin-top:6px}
+.sheet .dialogActions a.inline{font-size:.925rem}
+.tech{margin-top:1.25rem;overflow-wrap:anywhere}
+.tech>summary{font-size:1rem;color:#4336a0;justify-content:space-between;min-height:42px}
+.tech>summary svg{margin-left:6px}
+.tech p{font-size:.98rem;margin-top:10px}
+.mapTech{margin:0;padding:0;border-color:#d9d9ef}
+.mapTech>summary{padding:8px 0 0;font-size:.94rem;justify-content:flex-start;gap:6px}
+.mapTech p{max-width:70ch}
+.mapTech .key{font-size:.95rem;gap:20px}
+.mapTech code,.plan code{overflow-wrap:anywhere;white-space:normal;font-size:.89rem}
+.mapFoot{padding:22px 0 24px;margin:0;gap:16px;line-height:1.6}
+.mapFoot p{max-width:60ch;font-size:1rem}
+.mapFoot>div{flex-wrap:wrap;gap:10px 18px}
+.atlas .insActions{gap:12px 16px}
+.branchInfo{font-size:.875rem!important;font-weight:460}
+.targets button[aria-pressed=true] .branchInfo{color:currentColor}
+.targets button[aria-pressed=true]{outline:1px solid currentColor}
+.journey{margin:36px 0 50px;border-top:1px solid var(--line);padding-top:42px}
+.lifeIntro,.lifeGrid,.planGrid,.planNav{display:grid;gap:clamp(16px,3vw,40px)}
+.lifeIntro{align-items:end;grid-template-columns:1fr 1fr;margin:0 0 26px}
+.lifeIntro h2{margin-top:8px;font-size:clamp(1.58rem,2.2vw,2rem);max-width:23em}
+.lifeIntro p,.journey p,.plan p{font-size:1rem;line-height:1.6}
+.lifeGrid{grid-template-columns:minmax(235px,.78fr) minmax(0,1.65fr);gap:0;border:1px solid #dfe2ef;border-radius:20px;background:white;overflow:hidden}
+.lifeSteps{padding:14px;border-right:1px solid #e4e7f2;display:grid;gap:3px;background:#f1f3f9}
+.lifeSteps button,.planNav button{border-radius:11px;text-align:left;gap:12px;font-size:1rem;font-weight:550;letter-spacing:-.01em;color:#43516c;padding:10px 14px;border:1px solid transparent;min-height:48px}
+.lifeSteps b,.planNav b{display:grid;place-items:center;width:28px;height:28px;flex:none;background:white;border:1px solid #d4d8e4;font-size:.875rem;font-weight:600;border-radius:50%}
+.lifeSteps button:hover,.planNav button:enabled:hover{background:#eeeafd;color:var(--a2)}
+.lifeSteps button[aria-pressed=true],.planNav button[aria-current]{background:white;box-shadow:0 3px 9px #2a23610b;border-color:#dad8ef;color:var(--a2)}
+.lifeSteps [aria-pressed=true] b,.planNav button[aria-current] b{background:var(--a);border-color:var(--a);color:white}
+#lifeDemo{background:linear-gradient(130deg,#fff 55%,#f6f5ff);padding:clamp(24px,4.5vw,58px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.lifeTitle img{width:64px;height:64px}
+.lifeTitle span{font-size:.9375rem;color:var(--a2);font-weight:540}
+.lifeTitle h3{font-size:clamp(1.4rem,2.2vw,1.85rem);margin:3px 0}
+#lifeDemo>p{margin-top:18px;max-width:61ch;font-size:1.1rem}
+.demoNote,.holdNote,.opNote{background:#f3f1ff;border-radius:13px;padding:18px 20px;margin:20px 0;color:#302961}
+.demoNote p,.holdNote p,.opNote p{color:#47496b;margin-top:5px}
+#lifeDemo .inline,.plan .inline{font-weight:550}
+.plan{max-width:1120px;margin:0 auto 70px}
+.planLinks{margin:18px 0;font-size:.95rem;gap:10px 22px;min-height:34px}
+.planLinks a:first-child{margin-right:auto}
+.planNav{grid-template-columns:repeat(4,minmax(0,1fr));background:#eceef6;padding:6px;border-radius:15px;gap:4px;scroll-margin-top:22px}
+.planNav button{padding:12px 15px;min-height:54px;justify-content:center}
+.planNav button:disabled{color:#545d76;cursor:default;font-weight:440}
+.planGrid{grid-template-columns:minmax(0,1.87fr) minmax(0,1fr);gap:26px;align-items:start;margin-top:24px}
+.planPanel,#reviewGuide{min-width:0;padding:clamp(22px,2.6vw,36px);overflow-wrap:anywhere;background:#fff;border-radius:18px;border:1px solid var(--line)}
+#partTitle{margin-top:7px;font-size:clamp(1.5rem,2.2vw,2rem);outline:none!important}
+#proposal{margin:0;padding:0;box-shadow:none;border:none}
+#proposal label{font-size:1rem;margin:23px 0 0;line-height:1.4}
+#proposal label>span{display:block;font-size:.94rem;line-height:1.55;font-weight:430;color:#4a5971;margin-top:4px}
+#proposal textarea,#proposal input,#proposal select{color:#162039;border-color:#b9c2d4;min-height:48px}
+#proposal select{padding-right:40px;text-overflow:ellipsis}
+#proposal textarea{min-height:86px}
+#proposal textarea::placeholder,#proposal input::placeholder{color:#68748c}
+.opNote{margin:14px 0;align-items:flex-start;background:#f5f6fc;padding:16px;gap:15px}
+.opNote img{flex:none;width:42px;height:42px}
+.opNote b{color:#24294f}
+.opNote p{margin:4px 0}
+.opNote span{font-size:.9rem;color:#4b4383}
+.planSide>p{margin:16px 8px;color:#505c73;font-size:.94rem}
+#reviewGuide{padding:24px}
+#reviewGuide h3{font-size:1.35rem;margin-top:7px}
+.checkpoint{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}
+.checkpoint strong{color:#323774;font-weight:615}
+.checkpoint p{margin-top:7px}
+#reviewGuide .tech strong{display:block;margin-top:10px;font-size:.875rem}
+#reviewGuide .tech code{display:block;margin:4px 0}
+.formEnd{justify-content:flex-end}
+.formEnd #stepBack{margin-right:auto}
+.reviewRows dt{font-size:1rem;font-weight:600;margin:17px 0 5px}
+.reviewRows dd{color:#424e66;white-space:pre-wrap}
+#draft{margin:18px 0 0;scroll-margin:25px;padding:20px;border-radius:12px;background:#f1faf8;border:1px solid #c5e9df}
+#draft p{margin-top:9px}
+#draft pre{font:inherit;max-height:35rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:white;color:#172d40}
+@media(max-width:980px){
+ .lifeIntro{grid-template-columns:1fr;gap:12px}
+ .planGrid{gap:17px;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+ .planNav button{padding:8px;gap:7px;font-size:.95rem}
+}
+@media(max-width:760px){
+ .lifeGrid,.planGrid{grid-template-columns:minmax(0,1fr)}
+ .lifeSteps,.planNav{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lifeSteps{border:0;border-bottom:1px solid var(--line);padding:8px}
+ .lifeSteps button,.planNav button{font-size:.91rem;padding:7px;gap:7px;justify-content:start;min-width:0}
+ .lifeSteps b,.planNav b{width:24px;height:24px}
+ .lifeSteps button:last-child{grid-column:1/-1}
+ .lifeTitle img{width:44px;height:44px}
+ .lifeTitle{gap:10px}
+ .lifeTitle span{font-size:.87rem}
+ .planGrid{margin-top:16px}
+ .planLinks{gap:10px 16px}
+ .planPanel,#reviewGuide{padding:20px}
+ .mapLabel{font-size:.875rem}
+ .mapLabel svg{display:none}
+ .mapFoot,.mapFoot>div{gap:11px}
+ .mapTech>summary{min-height:44px}
+ .mapTech .key{gap:9px}
+ .opNote img{display:none}
+ .opNote{padding:14px}
+ .sheet .dialogActions{gap:12px}
+ #draft{padding:14px}
+ .planNav{scroll-margin-top:6px}
+ .planLinks{font-size:.91rem}
+}
+@media(max-width:400px){
+ .lifeSteps button,.planNav button{flex-direction:column;align-items:flex-start}
+ .lifeSteps button:last-child{flex-direction:row;align-items:center}
+ .lifeSteps button{flex-direction:row}
+ .lifeSteps b{display:none}
+ .planNav button{flex-direction:row;padding:6px}
+ .planNav b{height:22px;width:22px}
+ .lifeSteps{gap:1px}
+ .mapLabel{font-size:.825rem}
+}
+

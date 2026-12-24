@@ -1,0 +1,198 @@
+/* Research and review */
+.guideBook{padding-block:clamp(24px,3vw,46px) 80px;--border:#dfe2ef;--tint:#f2f2ff}
+.guideBook h2{font-size:clamp(1.68rem,2.48vw,2.4rem);line-height:1.16;letter-spacing:-.042em;text-wrap:balance}
+.guideBook p,.impact p,.srcPanel p,.reviewStages p{font-size:1rem;line-height:1.58;letter-spacing:-.01em}
+.topic{font-size:.91rem;font-weight:610;color:#5140bf;letter-spacing:.006em;margin-bottom:13px;display:block}
+.story p{margin-top:1rem;font-size:1.04rem}
+.story p b{color:#26204a;font-weight:630}
+.paperStudy{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);gap:clamp(25px,4vw,75px);align-items:center}
+.matrix,.docBlock,.branchDrawing{background:white;border:1px solid var(--border);border-radius:21px;box-shadow:0 4px 15px #10153b04}
+.matrix{padding:clamp(18px,2vw,30px)}
+.matrixTop,.smallLinks,.scopeNote>div,.studyEnd,.docCaption>div:first-child,.checkLine>div,.reviewStep>div,.reviewStep label,.srcLine,.sourcePair,.reviewStages summary,.srcPanel summary,.impact summary,.caseLine summary,.matrixResult{display:flex;align-items:center;gap:10px}
+.matrixTop,.checkLine>div,.reviewStep>div,.srcLine{justify-content:space-between}
+.matrixTop b{font-size:1.16rem;letter-spacing:-.023em;font-weight:640}
+.matrixTop span,.checkBadge{font-size:.875rem;color:#5643b7;background:#f2efff;border-radius:7px;padding:4px 9px;white-space:nowrap;font-weight:545;line-height:1.4;letter-spacing:0}
+.smallLinks,.scopeNote>.smallLinks,.studyEnd{flex-wrap:wrap;gap:12px 23px}
+.smallLinks,.story .btn{margin-top:22px}
+.guideBook a.inline{font-size:1rem}
+.story .btn{width:fit-content;gap:10px}
+.segment{display:grid;grid-template-columns:.9fr 1fr 1.44fr;gap:4px;padding:4px;background:#f0f2fa;border-radius:11px;margin:19px 0 12px}
+.segment button{font-size:.945rem;letter-spacing:-.014em;font-weight:545;line-height:1.2;border-radius:8px;min-height:42px;color:#485167;padding:5px}
+.segment button[aria-pressed=true]{color:var(--a2);background:white;box-shadow:0 1px 4px #26204a22}
+.segment button:hover,.docNav a:hover{color:var(--a2)}
+.matrix table{width:100%;border-spacing:5px;border-collapse:separate;text-align:center;table-layout:fixed}
+.matrix table th,.matrix table td{border:none;font-size:.921rem;padding:0;text-align:center;font-weight:540;letter-spacing:-.013em}
+.matrix table thead th{font-weight:520;font-size:.88rem;padding:6px 0;color:var(--muted)}
+.matrix table tbody th{font-weight:630;color:#464f67}
+.matrix table th:first-child{width:13%}
+.matrix table td:last-child,.matrix table th:last-child{width:24%}
+.matrix table td span{min-height:37px;display:flex;justify-content:center;align-items:center;border-radius:7px;padding:4px 2px;font-size:.9rem;background:#f2f4f8;color:#565f75}
+.matrix td span.cell-POS{color:#fff;background:#5440ca}
+.matrix td span.cell-NEG{color:#fff;background:#08766c}
+.matrix td span.cell-NONSIG,.matrix td span.cell-UNKNOWN{background:#fdf1d7;color:#77401a}
+.matrix td.altered{color:#983227;background:#fff1ea;outline:1px dashed currentColor;border-radius:7px}
+.matrixResult{align-items:flex-start;gap:11px;background:#edf8f4;color:#0d6756;border-radius:12px;padding:15px 16px;margin-top:14px}
+.matrixResult svg,.docCaption svg,.reviewStep svg,.scopeNote svg{flex-shrink:0}
+.matrixResult:not([data-case="0"]){color:#8c301f;background:#fff1eb}
+.matrixResult b{font-size:1rem;font-weight:620}
+.matrixResult p{font-size:.97rem;line-height:1.45;margin-top:4px;color:inherit}
+.scopeNote{margin:35px 0 50px;padding:25px 30px;background:#eeeffc;border-radius:16px}
+.scopeNote p,.docBlock p{margin-top:8px}
+.scopeNote .smallLinks{margin-top:13px}
+.scopeNote>div:first-child,.docCaption>div:first-child{color:#322779}
+.reuseStory{border-top:1px solid var(--border);padding-top:45px}
+.branchDrawing{padding:clamp(15px,2.4vw,36px);display:grid;grid-template-columns:36% 1fr;column-gap:11%;align-items:center;background:radial-gradient(#777bb227 1px,transparent 1px) 0 0/16px 16px,#f2f3fc}
+.branchList{display:grid;gap:9px}
+.rootNode,.branchList a{position:relative;background:white;color:var(--ink);border:1px solid #cfd1e7;display:block;border-radius:11px;font-weight:545;text-decoration:none;font-size:.93rem;padding:11px 13px;line-height:1.35}
+.branchList a:hover,.rootNode:hover{border-color:#6251dd;color:#4831b8}
+.rootNode{display:grid;justify-items:center;text-align:center;gap:7px;padding:19px 12px;font-size:1rem;box-shadow:0 6px 20px #4d3c8b0d}
+.rootNode small{font-size:.88rem;color:var(--muted);font-weight:435}
+.rootNode::after,.branchList a::before{content:"";position:absolute;left:100%;width:16.2%;top:50%;height:2px;background:#9e94ee}
+.branchList a::before{height:auto;left:-10.7%;width:10.7%;background:none;border-top:2px solid #9e94ee;border-left:2px solid #9e94ee;bottom:-15px}
+.branchList a::after{content:"";position:absolute;left:-10.7%;top:-14px;height:calc(50% + 16px);width:2px;background:#9e94ee}
+.branchList a:first-child::after{display:none}
+.branchList a:last-child::before{bottom:auto;border-left:0}
+.studyEnd{border-top:1px solid var(--border);margin-top:45px;padding-top:32px}
+.studyEnd>div{margin-right:auto}
+.studyEnd h2{font-size:1.45rem;margin-bottom:7px}
+.docPages{padding-top:10px}
+.guideBook nav.docNav{position:static;display:flex;align-items:center;flex-wrap:wrap;gap:8px clamp(18px,3vw,38px);color:var(--muted);padding:0;background:transparent;box-shadow:none;border-radius:0;border:0;border-bottom:1px solid var(--border);width:auto;margin:0 0 28px}
+.guideBook .docNav a{color:var(--muted);font-size:1rem;font-weight:530;text-decoration:none;position:relative;padding:15px 0 14px;letter-spacing:-.018em;border-radius:0;border-bottom:3px solid transparent;display:block}
+.guideBook .docNav a[aria-current],.guideBook .docNav a:hover{color:var(--a2);border-bottom-color:#6251dd;background:none}
+.docBlock{padding:clamp(22px,3vw,42px);margin-bottom:28px}
+.docBlock .topText{max-width:760px}
+.docBlock h2{font-size:clamp(1.5rem,2.15vw,2.14rem)}
+.docBlock h3,.srcPanel h3{font-size:1.17rem;letter-spacing:-.025em;margin:0}
+.conceptFlow,.rail{position:relative;display:grid;gap:clamp(23px,4vw,72px);margin:32px 0;grid-template-columns:repeat(3,1fr)}
+.conceptFlow.four{grid-template-columns:repeat(4,1fr);gap:clamp(20px,2.4vw,42px)}
+.conceptFlow>div{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.flowIcon,.rail button span{display:grid;place-items:center;color:#4734c1;width:55px;height:55px;border-radius:17px;background:#edeaff;border:1px solid #d7d1ff;box-shadow:0 0 0 7px white;position:relative;z-index:1;margin-bottom:10px}
+.conceptFlow>div:nth-child(even) .flowIcon{background:#e4f7f5;border-color:#bfe4df;color:#087568}
+.conceptFlow::before,.rail::before{content:"";height:2px;background:linear-gradient(90deg,#8171e4,#69b6b3,#947ade);left:2%;width:71%;position:absolute;top:27px}
+.conceptFlow.four::before{width:77%}
+.conceptFlow p{margin:0 0 6px}
+.conceptFlow a{margin-top:auto}
+.docCaption{background:#f4f4fc;display:flex;align-items:center;gap:25px;border-radius:15px;padding:22px 24px}
+.docCaption>div:first-child{flex-shrink:0}
+.docCaption p{margin:0;flex:1}
+.docCaption .btn{flex-shrink:0}
+.rail{grid-template-columns:repeat(7,1fr);gap:8px;margin-top:34px}
+.rail::before{left:7%;width:86%}
+.rail button{display:flex;flex-direction:column;align-items:center;font-weight:565;gap:4px;color:#465168;font-size:1rem;letter-spacing:-.015em;border-radius:10px}
+.rail button span{border-radius:50%;background:#f4f4fc;color:#555578;transition:background .15s}
+.rail button[aria-pressed=true] span,.rail button:hover span{background:#563bd3;color:white;border-color:#563bd3}
+.rail button[aria-pressed=true]{color:#4933c3}
+#stageBody,.receiptCard,.sourcePair{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:30px}
+#stageBody{padding:28px;background:#f4f4fc;border-radius:15px}
+#stageBody h3{display:flex;gap:9px;align-items:center;flex-wrap:wrap;min-height:29px}
+#stageBody>div+div{border-left:1px solid #dcdced;padding-left:28px}
+.sourcePair{margin:26px 0}
+.sourcePair article{min-width:0;padding:22px;border:1px solid var(--line);border-radius:14px}
+.sourcePair .topic{margin-bottom:6px}
+.guideBook .sourcePair h3 a{font-size:1.2rem}
+#repoGuide{overflow-wrap:anywhere}
+.nextSteps code{overflow-wrap:anywhere}
+
+.caseLine,.reviewStep,.checkLine,.srcLine,.srcInfo,.reviewStages{border-top:1px solid #e4e6f0}
+.caseLine summary,.srcPanel summary,.impact summary,.reviewStages summary{position:relative;cursor:pointer;min-height:49px;font-weight:565;font-size:1rem;color:#323651;list-style:none;padding:8px 0}
+.caseLine summary::-webkit-details-marker,.impact summary::-webkit-details-marker,.srcPanel summary::-webkit-details-marker,.reviewStages summary::-webkit-details-marker{display:none}
+.caseLine summary .checkBadge,.srcPanel summary svg:last-child,.impact summary svg:last-child,.reviewStages summary svg:last-child{margin-left:auto}
+.caseLine[open] summary svg:last-child,.impact[open] summary svg:last-child,.srcPanel[open] summary svg:last-child,.reviewStages[open] summary svg:last-child{transform:rotate(180deg)}
+.caseLine p{margin:0 0 12px}
+.checkBadge[data-mark="Pass"]{color:#085e52;background:#e1f6ef}
+.checkBadge[data-mark="Partial"],.checkBadge[data-mark="Held"]{color:#75420b;background:#fff2db}
+.checkBadge[data-mark="Blocked"]{color:#a1281d;background:#ffebe5}
+.reviewStages{margin:20px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.reviewStep,.checkLine{padding-block:14px}
+.reviewStep p,.checkLine p,.srcInfo p,.impact p{margin:5px 0 12px}
+.reviewStep label:not(.sr){display:flex;align-items:center;gap:8px;margin:0}
+.reviewStep>div select{width:min(43%,180px)}
+.sendBox .reviewStep textarea{min-height:76px}
+.sendBox .reviewStep .sr{margin:0}
+.impact,.srcPanel{margin-top:16px;letter-spacing:-.015em}
+.impact{padding:0 12px;border-radius:10px;background:#f2f2fe}
+.impact[open]{padding-bottom:13px}
+.impactLinks{display:grid;gap:8px;margin:13px 0}
+.impact summary,.sheet .srcPanel summary,.srcPanel summary{color:var(--a2);font-size:1rem;display:flex;align-items:center;gap:8px}
+.impact p,.srcInfo p,.sheet .srcInfo p{font-size:1rem;line-height:1.5}
+.srcLine{padding:12px 0}
+.srcLine>div{min-width:0}
+.srcLine b{font-size:.94rem;font-weight:600}
+.srcLine span,.srcLine span a.inline,.guideBook .srcLine a.inline{display:block;margin-top:3px;font: .9rem/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.sheet .srcLine button{display:flex}
+.srcInfo{padding:8px 0}
+#reviewEntry .reviewStages summary{display:flex}
+@media(max-width:1020px){
+ .docCaption{flex-wrap:wrap;gap:15px}
+ .docCaption p{flex:auto}
+ .paperStudy,.receiptCard{grid-template-columns:1fr}
+ .story{max-width:780px}
+ .guideBook{max-width:790px}
+ .conceptFlow.four{grid-template-columns:repeat(2,1fr)}
+ .conceptFlow.four:before{width:54%}
+ .rail button{font-size:.9rem}
+}
+@media(max-width:760px){
+ .guideBook{width:92%}
+ .guideBook nav.docNav{display:grid;grid-template-columns:auto auto;gap:0 12px;padding:6px;margin-block:4px 18px;border:1px solid var(--line);border-radius:14px;background:#fff}
+ .guideBook .docNav a{font-size:.94rem;text-align:center;min-height:44px;padding:11px 2px;border-bottom:none}
+ .guideBook .docNav a[aria-current]{background:#eeeafe;border-radius:10px}
+ .sourcePair,.conceptFlow,.conceptFlow.four,#stageBody{grid-template-columns:1fr}
+ .conceptFlow>div{display:grid;grid-template-columns:44px 1fr;row-gap:6px;column-gap:15px;align-items:start}
+ .conceptFlow p,.conceptFlow a{grid-column:2}
+ .conceptFlow h3{align-self:center}
+ .conceptFlow .flowIcon{width:44px;height:44px;margin:0;border-radius:13px}
+ .conceptFlow:before,.conceptFlow.four:before,.rail:before{display:none}
+ .conceptFlow{margin:22px 0}
+ .rail{grid-template-columns:repeat(4,1fr);gap:19px 6px;margin:21px 0}
+ .rail button span{width:43px;height:43px}
+ .rail button:last-child{grid-column:span 2}
+ #stageBody,.docCaption,.scopeNote{padding:18px;gap:16px}
+ #stageBody>div+div{padding:16px 0 0;border-left:0;border-top:1px solid #dcdced}
+ .docBlock,.sourcePair article{padding:18px}
+ .guideBook .matrix{padding:16px 10px}
+ .matrixTop b{font-size:1rem}
+ .matrixTop span{font-size:.82rem;padding:4px}
+ .segment{margin:13px 0 8px;grid-template-columns:.93fr .96fr 1.4fr;gap:2px}
+ .matrix table{border-spacing:3px}
+ .matrix table td span,.matrix table td,.matrix table th,.matrix table thead th,.segment button{font-size:.875rem;line-height:1.25}
+ .matrix table th:first-child{width:16%}
+ .matrix table th:last-child,.matrix table td:last-child{width:28%}
+ .matrix table td span{min-height:48px;padding:2px 1px}
+ .matrixResult{padding:12px}
+ .branchList a,.rootNode{font-size:.897rem;overflow-wrap:anywhere;padding:10px}
+ .guideBook .rail button{font-size:.875rem;overflow-wrap:anywhere}
+ .scopeNote{margin:24px 0}
+ .branchDrawing{grid-template-columns:37% 1fr}
+}
+@media(max-width:490px){
+ .guideBook .matrix table{table-layout:auto}
+ .matrix table td span,.matrix table th{overflow-wrap:anywhere}
+ .matrix table th:first-child{width:auto}
+ .matrix table td:last-child,.matrix table th:last-child{width:auto}
+ .matrixTop{flex-wrap:wrap}
+ .guideBook .matrix table thead th,.guideBook .matrix table td{font-size:.875rem}
+ .docPages .sourcePair article{padding:14px}
+ .guideBook .rail{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .guideBook .rail button:last-child{grid-column:1/-1}
+}
+
+.guideBook .docNav a::after{display:none}
+.impact,.srcPanel,.caseLine{padding-bottom:0}
+.impact summary svg:first-child,.srcPanel summary svg:first-child{margin-left:0;transform:none}
+.impact[open] summary,.srcPanel[open] summary,.caseLine[open] summary{margin-bottom:0}
+
+.guideBook .topic{width:fit-content;max-width:100%;background:none;padding:0;border-radius:0;font-size:.93rem}
+.guideBook .matrix :is(.smallLabel,.wideLabel){font-weight:inherit}
+.matrix .smallLabel{display:none}
+@media(max-width:550px){
+ .guideBook .matrix table{table-layout:fixed;border-spacing:2px}
+ .guideBook .matrix table th:first-child{width:9%}
+ .guideBook .matrix table td:last-child,.guideBook .matrix table th:last-child{width:22%}
+ .matrix .smallLabel{display:inline}
+ .matrix .wideLabel{display:none}
+ .matrix .smallLabel.keyNote{display:block;margin-top:8px;line-height:1.45;font-size:.875rem;color:var(--muted)}
+ .guideBook .matrix table td span,.guideBook .matrix table th{overflow-wrap:normal}
+ .guideBook .matrix table td span{min-height:42px;letter-spacing:-.026em}
+ .guideBook .matrix table thead th{font-weight:570}
+}

@@ -1,0 +1,355 @@
+/* Live airway comparison */
+.wpRail .awShortcut{padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--rim);grid-template-columns:1fr}
+.aw{--violet:#6954d9;--teal:#048677;min-width:0}
+.aw .wpTitle{display:flex}
+.awActions,.awActions button.inline,.awGene,.awCaption,.awProof,.awFoot,#awStatus,.awRelated,.awFiles,.awPlot figcaption,.awPlot figcaption div,.aw summary{display:flex;align-items:center;gap:10px}
+.awActions{gap:16px;flex-wrap:wrap;margin:0 0 18px;scroll-margin-top:16px}
+.awGene{min-width:0;font-weight:595;margin-right:auto}
+.awGene span{position:relative;min-width:0}
+.awGene select{appearance:none;width:100%;padding:11px 38px 11px 13px;background:white;color:#262f47;border-radius:10px;font-size:.96rem;cursor:pointer;font-weight:520;border:1px solid #cfd2e2;letter-spacing:-.01em}
+.awGene svg{position:absolute;right:12px;top:calc(50% - 9px);pointer-events:none;color:var(--purple)}
+.aw button.inline{font-size:.94rem;gap:6px;min-height:40px}
+.awBoard{overflow:hidden;margin-bottom:17px;scroll-margin:12px}
+.awPanel{padding:clamp(18px,2.1vw,30px);font-variant-numeric:tabular-nums}
+.awPanel h3{font-size:1.32rem;letter-spacing:-.03em;line-height:1.3}
+.awCaption{justify-content:space-between;margin-bottom:20px;gap:20px}
+.awCaption p,.awPanel[role="alert"] p{margin-top:6px}
+.awPanel[role="alert"] p{margin-bottom:15px}
+.awCaption .btn{font-size:.925rem;color:var(--purple);border-color:#d6d2f4;background:#f9f9ff}
+.awCaption .btn:hover{background:#f1efff;border-color:#a69cef}
+.awGrid,.awPair,.awCompare{display:grid;gap:14px;align-items:center;border-bottom:1px solid #e9ebf4;padding:10px 6px;font-size:.974rem}
+.awGrid{grid-template-columns:1.2fr 2.6fr 1.13fr}
+.awGrid>:last-child,.awCompare>:last-child{text-align:right}
+.awGrid strong,.awCompare strong,.awGrid b,.awCompare b,.awPair strong{font-weight:610}
+.awRaw .awGrid>:nth-child(2){display:flex;align-items:center;gap:8px}
+.awRaw .awGrid b{min-width:50px;text-align:right}
+.awBar{display:block;flex:1;height:10px;border-radius:3px;background:#f2f1fa}
+.awBar i{height:100%;background:var(--violet);border-radius:inherit;display:block}
+.awBar.trt i{background:var(--teal)}
+.awPair{grid-template-columns:.8fr 1fr 1fr}
+.awPair small{display:block;color:var(--dim);margin-top:2px;font-size:.9rem}
+.awPair.awColumns>span:nth-child(2){color:var(--purple)}
+.awPair.awColumns>span:nth-child(3){color:var(--ok)}
+.awColumns{font-size:.9rem;line-height:1.3;color:#505c72;font-weight:610;padding-top:0}
+.awProof,#awStatus{color:var(--ok);gap:7px;flex-wrap:wrap;font-size:.94rem}
+.awProof{align-items:flex-start;flex-wrap:nowrap;margin:19px 0 0;font-weight:570}
+.awProof svg{margin-top:1px;flex-shrink:0}
+.awLink{display:inline-block;margin-top:12px}
+.awFoot{justify-content:space-between;flex-wrap:wrap;background:#f7f9fc;border-top:1px solid #e3e6f0;padding:15px clamp(18px,2.1vw,30px)}
+.awFoot b{font-weight:610}
+.awFoot .inline{font-size:.94rem}
+.aw summary{cursor:pointer;color:var(--purple);font-weight:590;list-style:none;letter-spacing:-.016em}
+.aw summary::-webkit-details-marker{display:none}
+.aw summary svg{flex-shrink:0}
+.aw summary svg:last-child{margin-left:auto}
+.aw details[open] summary svg:last-child{transform:rotate(180deg)}
+.awSheet summary{padding-top:18px}
+.awScroll{overflow:auto;margin-top:12px}
+.awScroll table{border-collapse:collapse;width:100%;font-size:.94rem;text-align:left}
+.awScroll :is(td,th){padding:8px 10px;border-bottom:1px solid #eaebf3;white-space:nowrap}
+.awScroll th{color:#505c72;font-weight:600}
+.awSummary{display:grid;align-items:center;grid-template-columns:minmax(175px,.83fr) 2fr;gap:24px;border-radius:13px;background:#f4f3ff;padding:20px 23px;color:#271e5f}
+.awSummary h3{font-size:2.15rem;letter-spacing:-.04em;line-height:1.2;color:#3825a0;margin-top:5px}
+.awSummary h3 small{font-size:1.05rem;letter-spacing:0}
+.awSummary span{font-size:.94rem;color:#4e4782;font-weight:545}
+.awSummary strong{font-size:1.08rem;line-height:1.35;font-weight:650;letter-spacing:-.02em}
+.awSummary p{font-size:.974rem;margin-top:4px}
+.awPlot{margin:23px 0 0}
+.awPlot figcaption{justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+.awPlot figcaption strong{font-size:1.11rem;letter-spacing:-.025em;font-weight:650}
+.awPlot figcaption div{gap:16px;color:#454e66;font-size:.93rem}
+.awPlot figcaption span:before{content:'';display:inline-block;height:10px;width:10px;border-radius:3px;background:var(--violet);margin-right:6px}
+.awPlot figcaption span+span:before{background:var(--teal)}
+.awCompare{grid-template-columns:1.05fr 4fr 1.15fr;width:100%;text-align:left;padding-inline:12px;border-radius:8px;line-height:1.35;border:1px solid transparent;border-bottom:1px solid #e9ebf4}
+button.awCompare:hover{background:#f7f8fc}
+.awCompare[aria-pressed=true]{border-color:#bbb3fa;background:#f7f6ff}
+.awValue{display:flex;align-items:center;gap:11px;font-size:.93rem}
+.awValue b{min-width:50px;text-align:right;font-weight:515}
+.awValue+.awValue{margin-top:3px}
+.awPlot .awBar{background:#eceef6;height:9px}
+.aw .awHint{margin:12px 0;font-size:.94rem}
+#awDetail{background:#f7f8fc;padding:18px 20px;border-radius:12px}
+#awDetail strong{font-size:1.02rem;font-weight:645}
+.awMath{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px;font-size:.93rem}
+.awMath b{display:block;color:var(--ok);font-weight:600}
+.awMath div+div b{color:var(--purple)}
+.awMath span{display:block;color:#49556a;margin-top:3px}
+#awDetail p,.aw .awLimit{font-size:.95rem;margin-top:12px}
+.awNotes{background:white;border-radius:13px;border:1px solid var(--rim);padding:0 20px}
+.awNotes summary{padding:16px 0}
+.awNotes p{margin-bottom:15px}
+.awNotes code{white-space:normal;overflow-wrap:anywhere;color:var(--purple)}
+.awFiles,.awRelated{flex-wrap:wrap;gap:10px 20px;margin:10px 0 19px}
+.awRelated{font-size:.975rem;color:var(--dim);margin:18px 0;gap:5px 10px}
+@media(min-width:941px) and (max-width:1150px){
+ .wpPage .wpRail{display:grid;grid-template-columns:1fr 5fr;gap:5px}
+ .wpRail .awShortcut{margin:0;padding:0;border-bottom:0}
+}
+@media(max-width:770px){
+ .aw .wpTitle h2{order:0}
+ .awActions{gap:10px}
+ .awGene{width:100%}
+ .awGene span{flex:1}
+ .awActions button.inline{order:2}
+ .awCaption{flex-direction:column;gap:11px;align-items:start}
+ .awSummary{grid-template-columns:1fr;gap:10px;padding:16px}
+ .awMath{grid-template-columns:1fr;gap:10px}
+ .awPanel{padding:16px}
+ .awGrid,.awPair,.awCompare{font-size:.9rem;gap:7px;padding-inline:3px}
+ .awGrid{grid-template-columns:1.08fr 1.53fr 1.05fr}
+ .awGrid strong,.awGrid b{min-width:0}
+ .awCompare{grid-template-columns:1fr 2.8fr 1.05fr}
+ .awValue{gap:5px;font-size:.89rem}
+ .awValue b{min-width:41px}
+ .awPair{grid-template-columns:.81fr 1fr 1fr}
+ .awProof,.awFoot,#awStatus,.awColumns{font-size:.875rem}
+ .awCompare.awColumns{grid-template-columns:1fr 2fr 1.4fr}
+ .awBar{height:8px}
+ .awFoot{padding:14px 16px}
+}
+@media(max-width:480px){
+ .awGrid,.awPair,.awCompare{font-size:.875rem;letter-spacing:-.02em}
+ .awRaw .awGrid b{min-width:36px}
+ .awGrid>:nth-child(2){overflow-wrap:anywhere}
+ .awGrid,.awPair{padding-inline:0;gap:4px}
+ .awCompare{grid-template-columns:1fr 2fr 1fr}
+ .awPlot figcaption{gap:7px}
+ .awGrid:not(.awRaw .awGrid)>span:nth-child(2){text-align:center}
+ .awSummary h3{font-size:1.85rem}
+ #awDetail{padding:14px}
+}
+@media(max-width:375px){
+ .awPanel{padding:14px 10px}
+ .awPair>div,.awGrid>span{overflow-wrap:anywhere}
+ .awCompare .awValue{gap:3px}
+ .awCompare{padding-inline:2px}
+ .awNotes{padding-inline:12px}
+}
+
+/* A persistent analysis-to-primitive link and a navigable decision trace. */
+.wpPage.awLive{display:block;max-width:1152px}
+.awLive .wpSelect{display:flex;position:relative;align-items:center;min-width:0;color:var(--purple);font-weight:580;float:right;width:288px;margin:0 0 15px 25px}
+.awLive .wpSelect select{background:white;border:1px solid #d7d5e9;border-radius:11px;appearance:none;width:100%;min-width:0;padding:12px 36px 12px 44px;text-overflow:ellipsis}
+.awLive .wpSelect svg{position:absolute;left:13px;pointer-events:none}
+.awLive .wpSelect svg:last-child{left:auto;right:13px}
+.awLive .wpFooter .wpTestLink{display:inline-flex}
+.awLive .wpAim{max-width:70ch}
+.awScroll .awChosen{background:#efecff;color:#362283;font-weight:640}
+.awActions{clear:both}
+.aw button.awTraceRun{font-size:inherit;min-height:32px;max-width:100%;font-weight:575;font-variant-numeric:tabular-nums}
+.awActions [data-run]{min-width:146px}
+@media(max-width:525px){.awActions [data-run]{min-width:auto}}
+.awGoals,.awMethods{display:flex;gap:4px;border-radius:13px;padding:4px;background:#ebeef8}
+.awGoals{margin-right:auto}
+.awGoals button,.awMethods button{padding:11px 15px;font-size:.95rem;line-height:1.24;letter-spacing:-.015em;font-weight:575;color:#50586e;border-radius:10px;flex:auto}
+.awGoals button[aria-pressed=true],.awMethods button[aria-pressed=true]{background:white;color:var(--purple);box-shadow:0 1px 5px #222a5e20}
+.awGoals button:hover,.awMethods button:hover{color:#322080;background:#f7f7ff}
+.awActions .awGene{margin-right:0}
+.awActions .awGene select{min-width:128px}
+.awBridge,.awBridge>div,.awMap,.awStepHead,.awFoot button,.awPick,.awChallenge,.wpLinked{display:flex;gap:12px;align-items:center}
+.awBridge{border-bottom:1px solid #deddf1;padding:21px clamp(18px,2.1vw,30px);gap:21px;background:linear-gradient(110deg,#fafaff,#f3f3ff 50%,#f6f9ff)}
+.awBridge .art{width:42px;height:42px;flex-shrink:0}
+.awBridge small,.awTriplet small{display:block;color:#525d77;margin:0 0 3px;font-size:.875rem;font-weight:550}
+.awBridge [data-tool]{font-size:1.09rem;font-weight:645;color:#251f4a;letter-spacing:-.024em;text-underline-offset:4px;text-decoration-color:#b5aae8}
+.awBridge [data-tool]:hover{color:var(--purple)}
+.awUses{flex:1;display:flex;align-items:center;gap:8px;color:#575880;max-width:148px;font-size:.925rem}
+.awUses:before,.awUses:after{content:'';flex:1;min-width:12px;height:1px;background:#ada1e8}
+.awMap{gap:6px;font-weight:580;font-size:.94rem;margin-left:auto;flex-shrink:0}
+.awLayout{display:grid;grid-template-columns:minmax(238px,25%) 1fr}
+.awRail{padding:24px 14px;background:#fafbfe;border-right:1px solid #e6e7f2;display:flex;flex-direction:column;gap:11px}
+.awRail button{display:flex;position:relative;align-items:center;gap:12px;border-radius:12px;border:1px solid transparent;min-height:76px;padding:11px 12px;text-align:left;line-height:1.3;color:#253048}
+.awRail i,.wpRole>i{flex-shrink:0;display:grid;place-items:center;width:38px;height:38px;border:1px solid #daddeb;background:white;color:#6454bc;border-radius:50%}
+.awRail b,.awRail small{display:block}
+.awRail b{font-size:1.02rem;font-weight:650;letter-spacing:-.018em}
+.awRail small{font-size:.89rem;color:#525e73;margin-top:3px;text-wrap:pretty}
+.awRail button:hover:not(:disabled){background:#eeedfc}
+.awRail button:not(:last-child):after{content:'';position:absolute;left:30px;top:calc(50% + 20px);height:47px;border-left:2px solid #dedff1;z-index:1;pointer-events:none}
+.awRail button.past i{background:#e2f5ef;color:var(--ok);border-color:#c5ecdf}
+.awRail button.past:after{border-left-color:#a4d9cb}
+.awRail button[aria-pressed=true]{background:#edebff;color:#392698;border-color:#dcd6ff}
+.awRail button[aria-pressed=true] i{background:#5843ca;color:white;border-color:#5843ca}
+.awRail button.bad i,.awRail button.bad[aria-pressed=true] i{background:#fff1e1;color:#98420a;border-color:#e9c9a3}
+.awRail button.bad small,.awBoard:has(.bad) #awStatus{color:#923805}
+.awRail button:disabled{cursor:not-allowed}
+.awLayout .awPanel{min-width:0;min-height:462px}
+.awStepHead,.awPick{justify-content:space-between;flex-wrap:wrap;margin-bottom:15px}
+.awStepHead .btn.outline{color:var(--purple);border-color:#cfc8fb;background:#f8f7ff}
+.awStepHead .btn.outline:hover{background:#ebe8ff}
+.awLayout .awCaption{margin-bottom:16px}
+.awLayout .awCaption h3{font-size:clamp(1.24rem,1.64vw,1.56rem)}
+.awLayout .awSheet summary{padding:16px 0}
+.awLayout .srcPanel{margin:10px 0 0}
+.awScope,.awWarn,.awBoundary{padding:15px 19px;background:#f5f4ff;border-radius:12px;margin:12px 0 21px;line-height:1.5}
+.awScope b{color:#413497}
+.awScope p,.awRoute p{margin-top:4px}
+.awRoute{position:relative;display:grid;gap:16px;margin:22px 0}
+.awRoute>div,.awWarn{display:flex;align-items:flex-start;gap:12px}
+.awRoute svg,.awWarn svg{color:var(--purple);flex:none}
+.awRoute b{font-size:.9rem;color:var(--dim);font-weight:545}
+.awRoute h3{margin-top:5px}
+.awSheet code,.wpRole code{overflow-wrap:anywhere;font-size:.9rem}
+.awPick>span{font-size:.9rem;color:var(--dim)}
+.awTriplet,.awAudit{display:flex;align-items:center;margin:20px 0}
+.awTriplet>div,.awAudit>div{background:#f6f7fd;border:1px solid #e0e2f1;padding:17px 15px;border-radius:14px;flex:1}
+.awTriplet b,.awAudit strong{font-size:1.17rem;display:block;margin-bottom:7px;letter-spacing:-.02em}
+.awTriplet span{font-size:.92rem;color:#434f65}
+.awTriplet i{font-style:normal;display:flex;flex:.7;align-items:center;gap:6px;font-weight:600;color:var(--ok);font-size:.89rem;white-space:nowrap}
+.awTriplet i:after,.awTriplet i:before{content:'';height:2px;background:#79bba8;flex:1}
+.awTriplet.miss i,.awAudit.miss strong,.awWarn svg{color:var(--danger)}
+.awTriplet.miss i:after,.awTriplet.miss i:before{background:#d59b67}
+.aw button.awChallenge{font-size:.98rem;line-height:1.45;margin:14px 0;text-align:left}
+.awMethods{max-width:415px}
+.awAudit{gap:12px}
+.awAudit>div{color:#49556b;font-size:.98rem}
+.awAudit strong{font-size:1.6rem;color:var(--ok)}
+.awWarn{background:#fff5e9}
+.awFoot{gap:20px;padding-block:9px}
+.awFoot button{margin-left:auto}
+.awLive p.awCaveat{margin:12px 0 16px;font-size:.95rem}
+.wpRole{display:grid;grid-template-columns:35px minmax(0,1fr);gap:12px;position:relative;padding-bottom:18px}
+.wpRole>i{width:35px;height:35px}
+.wpRole:not(:last-child):before{content:'';position:absolute;top:35px;bottom:0;left:17px;border-left:1px solid #d5d1ed}
+.wpRole:last-child{padding-bottom:0}
+.wpRole>div>span{font-size:.83rem;color:var(--purple);letter-spacing:.045em;text-transform:uppercase;font-weight:660;display:block;margin:3px 0 5px}
+.wpRole strong{font-size:1.07rem;letter-spacing:-.018em}
+.wpRole p{margin:4px 0 0}
+.wpRole .awMap{display:inline-flex;margin-top:9px}
+.wpRole .wpPick{display:block;margin:9px 0;font-size:.92rem;color:#4a5265}
+.wpPick select{width:100%;padding:9px 10px;font-weight:530;color:#2c3453;border-radius:9px;background:white;border:1px solid #d2d5e6;margin-top:6px;text-overflow:ellipsis;font-size:.97rem}
+.wpLinked{font-weight:605;gap:7px}
+.wpLinked .art{width:28px;height:28px}
+.wpStep .wpExample{align-self:start}
+@media(max-width:1080px){
+ .awLive .awActions{gap:8px}
+ .awGoals button{padding-inline:10px}
+ .awBridge{gap:12px}
+ .awBridge .art{width:33px;height:33px}
+ .awBridge [data-tool]{font-size:1rem}
+ .awRail{padding-inline:7px}
+ .awLive .awGene{margin-right:auto}
+}
+@media(max-width:940px){
+ .awLive .wpSelect{float:none;width:100%;margin:0 0 18px}
+ .awLive .awGoals{width:100%}
+ .awLayout{display:block}
+ .awRail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:9px;border-right:0;border-bottom:1px solid #e3e6f4}
+ .awRail button{flex-direction:column;gap:5px;justify-content:center;text-align:center;padding:7px 0;min-height:62px}
+ .awRail button:not(:last-child):after,.awRail small{display:none}
+ .awRail b{font-size:.91rem}
+ .awRail i{width:31px;height:31px}
+ .awRail svg{width:17px}
+ .awBridge{flex-wrap:wrap}
+ .awBridge>div{gap:7px}
+ .awLayout .awPanel{min-height:0}
+}
+@media(max-width:740px){
+ .awLive .awActions .awGene{width:auto}
+ .awLive .awActions .awGene select{min-width:0}
+ .awBridge{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:13px 16px;gap:12px}
+ .awBridge .awUses{display:none}
+ .awBridge>div{grid-column:1/-1}
+ .awBridge .awMap{grid-column:2;grid-row:1;margin:0}
+ .awBridge small{font-size:.78rem}
+ .awBridge [data-tool]{font-size:.94rem;line-height:1.24}
+ .awBridge .art{width:30px;height:30px}
+ .awPick .awGene{width:100%}
+ .awTriplet{display:grid;gap:0}
+ .awTriplet i{min-height:40px;justify-content:center}
+ .awTriplet i:before,.awTriplet i:after{max-width:35px}
+ .awTriplet>div{padding:13px 16px}
+ .awTriplet>div>b{display:inline-block;margin:0 8px 0 0}
+ .awFoot button{margin-left:0}
+ .awFoot{gap:4px 15px}
+ .awFoot #awStatus{width:100%}
+}
+@media(max-width:525px){
+ .awRail{padding:6px 2px}
+ .awRail b{font-size:clamp(.69rem,3.1vw,.86rem);letter-spacing:-.025em}
+ .awGoals button,.awMethods button{font-size:.89rem;padding:10px 5px;flex-basis:50%}
+ .awBridge .awMap svg{display:none}
+ .awBridge .awMap{font-size:.85rem}
+ .awLive .awActions .awGene{flex:1}
+ .awLive .awActions{gap:6px;margin-bottom:13px}
+ .awLive .awActions .btn,.awStepHead .btn{font-size:.86rem;padding-inline:9px;min-height:40px}
+ .awStepHead .wpKicker{font-size:.73rem}
+ .awStepHead{gap:7px}
+ .awAudit>div{padding:13px 10px;font-size:.9rem}
+ .awLayout .awCaption h3{font-size:1.17rem}
+ .awLayout .awPanel{padding:15px}
+ .awPanel .awSheet .awScroll,.awPanel .awScroll{overflow:auto}
+}
+
+/* Make provenance visible before the first run. */
+.aw .awNotes{scroll-margin-top:16px;clear:both;background:#fff;border:1px solid #bcddd9;border-radius:13px;overflow:hidden;padding:0;margin:0 0 20px}
+.awNotes summary{background:linear-gradient(105deg,#e6f7f4 0%,#f2faf9 80%);color:#105a52;padding:15px 18px;gap:11px;line-height:1.4}
+.aw details summary>svg:first-child{margin-left:0;transform:none}
+.awNotes summary .awReveal{color:#105a52}
+.awReveal span{font:inherit;color:inherit}
+.awNotes summary:hover{background:#e4f5f1}
+.awNotes summary:focus-visible{outline-offset:-4px}
+.awNotes summary strong{font-size:1.03rem;font-weight:650;letter-spacing:-.018em}
+.awOrigin{font-weight:480;font-size:.94rem;color:#375c5a;border-left:1px solid #b4d6d2;padding-left:16px;margin-left:5px}
+.awReveal{margin-left:auto;display:inline-flex;align-items:center;gap:7px;font-size:.92rem;white-space:nowrap}
+.awNotes:not([open]) .awReveal span+span,.awNotes[open] .awReveal span:first-child{display:none}
+.awNoteGrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:18px 20px 0}
+.awNoteGrid h3{font-size:1.03rem;margin-bottom:5px;line-height:1.4}
+.awNotes>p,.awNotes>.awFiles{margin-inline:20px}
+.awNotes>.awFiles{border-top:1px solid var(--rim);padding-top:14px}
+.awResultTools,.awResultTools button.inline{display:flex;align-items:center;gap:14px}
+.awResultTools{flex-wrap:wrap;gap:8px 16px}
+.aw button[data-aw-skip]{font-weight:600}
+.awFrame{display:grid;align-content:center;min-height:320px;padding:16px 0;gap:24px}
+.awFrame h3{font-size:clamp(1.29rem,2vw,1.75rem);line-height:1.25;letter-spacing:-.035em;text-wrap:balance}
+.awFlight{display:grid;grid-template-columns:1fr clamp(42px,5vw,80px) 1fr;align-items:center;--thread:#7763da;--wash:#f5f4ff;--line:#d8d1f8;--ink:#4d38b6}
+.awValidated .awFlight{--thread:#219a88;--wash:#ecf9f6;--line:#b9e4d9;--ink:#096258}
+.awTile{background:var(--wash);border:1px solid var(--line);padding:clamp(16px,1.6vw,22px);border-radius:15px;min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.awTile span{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:600;font-size:.96rem}
+.awTile strong{margin:12px 0 6px;font-size:clamp(1.16rem,1.55vw,1.45rem);line-height:1.2;letter-spacing:-.03em;overflow-wrap:anywhere;text-wrap:balance}
+.awTile small{font-size:.95rem;color:#4c5670;line-height:1.45}
+.awPath{height:2px;background:var(--line);position:relative}
+.awPath:before,.awPath:after{content:'';position:absolute;background:var(--thread)}
+.awPath:before{inset:0}
+.awPath:after{border-radius:50%;width:10px;height:10px;left:100%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 4px var(--wash)}
+.awFrame p{font-size:.94rem;color:#56617a}
+.awRail button[aria-pressed=true]{transition:background-color .2s ease,color .2s ease}
+@keyframes awEnter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes awPass{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes awTravel{from{left:0}to{left:100%}}
+@keyframes awDown{from{top:0}to{top:100%}}
+@keyframes awDrop{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@media(prefers-reduced-motion:no-preference){
+ .awFrame h3,.awFrame .awTile,.awPanel .awSummary,.awPanel .awScroll:has(.awChosen){animation:awEnter .22s ease-out both}
+ .awTile:first-child{animation-delay:.06s}
+ .awPath:before{transform-origin:left;animation:awPass .35s ease .21s both}
+ .awPath:after{animation:awTravel .35s ease .21s both}
+ .awFrame .awTile:last-child{animation-delay:.42s}
+ .awPanel .awPlot .awBar i{transform-origin:left;animation:awPass .42s ease both}
+}
+@media(max-width:850px){
+ .aw .awNotes summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:3px 10px;padding:13px 15px}
+ .awOrigin{grid-column:2/-1;grid-row:2;padding:0;border:none;margin:0}
+ .awReveal{grid-row:1;grid-column:3}
+ .awNoteGrid{grid-template-columns:1fr;gap:0}
+ .awFrame{min-height:240px;gap:18px}
+}
+@media(max-width:640px){
+ .awNotes summary strong{font-size:.97rem}
+ .awNotes summary .awOrigin{font-size:.89rem}
+ .awReveal span{display:none}
+ .awNoteGrid,.awNotes>p,.awNotes>.awFiles{margin-inline:15px}
+ .awFrame{padding:4px 0;gap:14px}
+ .awFlight{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr 26px 1fr}
+ .awPath{height:100%;width:2px;justify-self:center}
+ .awPath:after{top:100%;left:50%}
+ .awTile{padding:12px 14px}
+ .awTile strong{margin:5px 0 3px;font-size:1.12rem}
+ .awTile span,.awTile small{font-size:.89rem}
+ .awTile span svg{width:16px;height:16px}
+ .awResultTools{justify-content:space-between;width:100%}
+ .awResultTools button.inline{font-size:.875rem}
+}
+@media(max-width:640px) and (prefers-reduced-motion:no-preference){
+ .awPath:before{animation-name:awDrop;transform-origin:top}
+ .awPath:after{animation-name:awDown}
+}
+@media(prefers-reduced-motion:reduce){.awRail button[aria-pressed=true]{transition:none}}

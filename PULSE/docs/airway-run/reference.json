@@ -1,0 +1,453 @@
+{
+  "files": {
+    "counts.tsv": "96094cc72e016d0faa0e9d2c789e23246b35e2eadffec8523a491557d0eb9603",
+    "libraries.tsv": "3ab3a5c139113d970a1ed0f83ff68546002c403412779ff68304a327089305c3",
+    "samples.tsv": "1faa344e7af9b2bcdf52725ffca3c43d92f01415f20d17d645532e1aad5dde68"
+  },
+  "genes": {
+    "ENSG00000000003": {
+      "mean": -10.605331031929248,
+      "pairs": {
+        "N052611": {
+          "delta": -7.532837632953193,
+          "trt": {
+            "accession": "GSM1275867",
+            "cpm": 26.906867615243662,
+            "reads": 408,
+            "run": "SRR1039513",
+            "total": 15163415
+          },
+          "untrt": {
+            "accession": "GSM1275866",
+            "cpm": 34.43970524819686,
+            "reads": 873,
+            "run": "SRR1039512",
+            "total": 25348649
+          }
+        },
+        "N061011": {
+          "delta": -13.232157816603932,
+          "trt": {
+            "accession": "GSM1275875",
+            "cpm": 27.02685718332993,
+            "reads": 572,
+            "run": "SRR1039521",
+            "total": 21164133
+          },
+          "untrt": {
+            "accession": "GSM1275874",
+            "cpm": 40.25901499993386,
+            "reads": 770,
+            "run": "SRR1039520",
+            "total": 19126151
+          }
+        },
+        "N080611": {
+          "delta": -12.573583321997356,
+          "trt": {
+            "accession": "GSM1275871",
+            "cpm": 33.97341474838825,
+            "reads": 1047,
+            "run": "SRR1039517",
+            "total": 30818215
+          },
+          "untrt": {
+            "accession": "GSM1275870",
+            "cpm": 46.546998070385605,
+            "reads": 1138,
+            "run": "SRR1039516",
+            "total": 24448408
+          }
+        },
+        "N61311": {
+          "delta": -9.082745356162512,
+          "trt": {
+            "accession": "GSM1275863",
+            "cpm": 23.81777572703893,
+            "reads": 448,
+            "run": "SRR1039509",
+            "total": 18809481
+          },
+          "untrt": {
+            "accession": "GSM1275862",
+            "cpm": 32.90052108320145,
+            "reads": 679,
+            "run": "SRR1039508",
+            "total": 20637971
+          }
+        }
+      },
+      "symbol": "TSPAN6"
+    },
+    "ENSG00000000005": {
+      "mean": 0.0,
+      "pairs": {
+        "N052611": {
+          "delta": 0.0,
+          "trt": {
+            "accession": "GSM1275867",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039513",
+            "total": 15163415
+          },
+          "untrt": {
+            "accession": "GSM1275866",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039512",
+            "total": 25348649
+          }
+        },
+        "N061011": {
+          "delta": 0.0,
+          "trt": {
+            "accession": "GSM1275875",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039521",
+            "total": 21164133
+          },
+          "untrt": {
+            "accession": "GSM1275874",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039520",
+            "total": 19126151
+          }
+        },
+        "N080611": {
+          "delta": 0.0,
+          "trt": {
+            "accession": "GSM1275871",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039517",
+            "total": 30818215
+          },
+          "untrt": {
+            "accession": "GSM1275870",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039516",
+            "total": 24448408
+          }
+        },
+        "N61311": {
+          "delta": 0.0,
+          "trt": {
+            "accession": "GSM1275863",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039509",
+            "total": 18809481
+          },
+          "untrt": {
+            "accession": "GSM1275862",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039508",
+            "total": 20637971
+          }
+        }
+      },
+      "symbol": "TNMD"
+    },
+    "ENSG00000000419": {
+      "mean": 2.110277425379785,
+      "pairs": {
+        "N052611": {
+          "delta": -0.4272522293697188,
+          "trt": {
+            "accession": "GSM1275867",
+            "cpm": 24.071094802852787,
+            "reads": 365,
+            "run": "SRR1039513",
+            "total": 15163415
+          },
+          "untrt": {
+            "accession": "GSM1275866",
+            "cpm": 24.498347032222505,
+            "reads": 621,
+            "run": "SRR1039512",
+            "total": 25348649
+          }
+        },
+        "N061011": {
+          "delta": 2.200263740775386,
+          "trt": {
+            "accession": "GSM1275875",
+            "cpm": 24.00287316281749,
+            "reads": 508,
+            "run": "SRR1039521",
+            "total": 21164133
+          },
+          "untrt": {
+            "accession": "GSM1275874",
+            "cpm": 21.802609422042103,
+            "reads": 417,
+            "run": "SRR1039520",
+            "total": 19126151
+          }
+        },
+        "N080611": {
+          "delta": 1.9164824797511497,
+          "trt": {
+            "accession": "GSM1275871",
+            "cpm": 25.92622577264777,
+            "reads": 799,
+            "run": "SRR1039517",
+            "total": 30818215
+          },
+          "untrt": {
+            "accession": "GSM1275870",
+            "cpm": 24.009743292896616,
+            "reads": 587,
+            "run": "SRR1039516",
+            "total": 24448408
+          }
+        },
+        "N61311": {
+          "delta": 4.751615710362324,
+          "trt": {
+            "accession": "GSM1275863",
+            "cpm": 27.379809150502346,
+            "reads": 515,
+            "run": "SRR1039509",
+            "total": 18809481
+          },
+          "untrt": {
+            "accession": "GSM1275862",
+            "cpm": 22.62819344014002,
+            "reads": 467,
+            "run": "SRR1039508",
+            "total": 20637971
+          }
+        }
+      },
+      "symbol": "DPM1"
+    },
+    "ENSG00000000457": {
+      "mean": -0.39574323387412563,
+      "pairs": {
+        "N052611": {
+          "delta": 0.44019921798045486,
+          "trt": {
+            "accession": "GSM1275867",
+            "cpm": 10.815505610048923,
+            "reads": 164,
+            "run": "SRR1039513",
+            "total": 15163415
+          },
+          "untrt": {
+            "accession": "GSM1275866",
+            "cpm": 10.375306392068468,
+            "reads": 263,
+            "run": "SRR1039512",
+            "total": 25348649
+          }
+        },
+        "N061011": {
+          "delta": -1.3620805467137835,
+          "trt": {
+            "accession": "GSM1275875",
+            "cpm": 10.820192823396074,
+            "reads": 229,
+            "run": "SRR1039521",
+            "total": 21164133
+          },
+          "untrt": {
+            "accession": "GSM1275874",
+            "cpm": 12.182273370109856,
+            "reads": 233,
+            "run": "SRR1039520",
+            "total": 19126151
+          }
+        },
+        "N080611": {
+          "delta": 0.7192990186778743,
+          "trt": {
+            "accession": "GSM1275871",
+            "cpm": 10.740401415202015,
+            "reads": 331,
+            "run": "SRR1039517",
+            "total": 30818215
+          },
+          "untrt": {
+            "accession": "GSM1275870",
+            "cpm": 10.021102396524142,
+            "reads": 245,
+            "run": "SRR1039516",
+            "total": 24448408
+          }
+        },
+        "N61311": {
+          "delta": -1.3803906254410483,
+          "trt": {
+            "accession": "GSM1275863",
+            "cpm": 11.21774705001164,
+            "reads": 211,
+            "run": "SRR1039509",
+            "total": 18809481
+          },
+          "untrt": {
+            "accession": "GSM1275862",
+            "cpm": 12.598137675452689,
+            "reads": 260,
+            "run": "SRR1039508",
+            "total": 20637971
+          }
+        }
+      },
+      "symbol": "SCYL3"
+    },
+    "ENSG00000000460": {
+      "mean": -0.38444742245303065,
+      "pairs": {
+        "N052611": {
+          "delta": 0.7301938052613185,
+          "trt": {
+            "accession": "GSM1275867",
+            "cpm": 2.308187172876295,
+            "reads": 35,
+            "run": "SRR1039513",
+            "total": 15163415
+          },
+          "untrt": {
+            "accession": "GSM1275866",
+            "cpm": 1.5779933676149762,
+            "reads": 40,
+            "run": "SRR1039512",
+            "total": 25348649
+          }
+        },
+        "N061011": {
+          "delta": -1.1386320456981247,
+          "trt": {
+            "accession": "GSM1275875",
+            "cpm": 2.834985019230412,
+            "reads": 60,
+            "run": "SRR1039521",
+            "total": 21164133
+          },
+          "untrt": {
+            "accession": "GSM1275874",
+            "cpm": 3.9736170649285367,
+            "reads": 76,
+            "run": "SRR1039520",
+            "total": 19126151
+          }
+        },
+        "N080611": {
+          "delta": -1.1461461968039606,
+          "trt": {
+            "accession": "GSM1275871",
+            "cpm": 2.0442455865792355,
+            "reads": 63,
+            "run": "SRR1039517",
+            "total": 30818215
+          },
+          "untrt": {
+            "accession": "GSM1275870",
+            "cpm": 3.190391783383196,
+            "reads": 78,
+            "run": "SRR1039516",
+            "total": 24448408
+          }
+        },
+        "N61311": {
+          "delta": 0.016794747428644178,
+          "trt": {
+            "accession": "GSM1275863",
+            "cpm": 2.924057287917726,
+            "reads": 55,
+            "run": "SRR1039509",
+            "total": 18809481
+          },
+          "untrt": {
+            "accession": "GSM1275862",
+            "cpm": 2.907262540489082,
+            "reads": 60,
+            "run": "SRR1039508",
+            "total": 20637971
+          }
+        }
+      },
+      "symbol": "FIRRM"
+    },
+    "ENSG00000000938": {
+      "mean": -0.02995053178551796,
+      "pairs": {
+        "N052611": {
+          "delta": -0.07889966838074881,
+          "trt": {
+            "accession": "GSM1275867",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039513",
+            "total": 15163415
+          },
+          "untrt": {
+            "accession": "GSM1275866",
+            "cpm": 0.07889966838074881,
+            "reads": 2,
+            "run": "SRR1039512",
+            "total": 25348649
+          }
+        },
+        "N061011": {
+          "delta": 0.0,
+          "trt": {
+            "accession": "GSM1275875",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039521",
+            "total": 21164133
+          },
+          "untrt": {
+            "accession": "GSM1275874",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039520",
+            "total": 19126151
+          }
+        },
+        "N080611": {
+          "delta": -0.04090245876132303,
+          "trt": {
+            "accession": "GSM1275871",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039517",
+            "total": 30818215
+          },
+          "untrt": {
+            "accession": "GSM1275870",
+            "cpm": 0.04090245876132303,
+            "reads": 1,
+            "run": "SRR1039516",
+            "total": 24448408
+          }
+        },
+        "N61311": {
+          "delta": 0.0,
+          "trt": {
+            "accession": "GSM1275863",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039509",
+            "total": 18809481
+          },
+          "untrt": {
+            "accession": "GSM1275862",
+            "cpm": 0.0,
+            "reads": 0,
+            "run": "SRR1039508",
+            "total": 20637971
+          }
+        }
+      },
+      "symbol": "FGR"
+    }
+  }
+}
